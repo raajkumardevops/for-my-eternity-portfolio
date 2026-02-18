@@ -77,7 +77,7 @@ And one last thing —
 
 Whatever and wherever it takes us,
 WE FIGHT, WE CRY, WE LAUGH, AND WE LOVE — FOREVER AND EVER  
-🤍🫂🪄.
+🤍.
 
 Happy Valentine’s Day to my Valentine 🤍`;
 
@@ -88,7 +88,7 @@ Happy Valentine’s Day to my Valentine 🤍`;
       <div className={`book ${open ? "open glow" : ""}`}>
         {/* 📕 COVER */}
         <div className="book-cover" onClick={handleCoverTap}>
-          <h2>For My Kutty Babe 🪄</h2>
+          <h2>For My Babe 🪄</h2>
           <p className="text-danger">Tap once to open!!</p>
         </div>
 
@@ -96,7 +96,7 @@ Happy Valentine’s Day to my Valentine 🤍`;
         <div className="book-content">
           <p className="preserve-lines">{letterText}</p>
 
-          <span className="signature">— Forever your RK 🤍</span>
+          <span className="signature">— Forever your love 🤍</span>
 
           <button
             className="btn btn-outline-danger mt-4 w-100"

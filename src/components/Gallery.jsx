@@ -2,15 +2,13 @@ import { useState } from "react";
 import "../styles/mobile.css";
 import BackButton from "./BackButton";
 
-import img1 from "../assets/images/image1.jpeg";
-import img2 from "../assets/images/image2.jpeg";
-import img3 from "../assets/images/image3.jpeg";
-import img4 from "../assets/images/image4.jpeg";
-import img5 from "../assets/images/image5.jpeg";
-import img6 from "../assets/images/image6.jpeg";
-import img7 from "../assets/images/image7.jpeg";
+import img1 from "../assets/images/image1.jpg";
+import img2 from "../assets/images/image2.avif";
+import img3 from "../assets/images/image3.png";
+import img4 from "../assets/images/image4.jpg";
 
-const images = [img1, img2, img3, img4, img5, img6, img7];
+
+const images = [img1, img2, img3, img4];
 
 const Gallery = ({ goNext, goBack }) => {
   const [cards, setCards] = useState(
